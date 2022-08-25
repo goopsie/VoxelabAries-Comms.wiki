@@ -18,7 +18,7 @@ First four bytes are always "5A 5A A5 A5"
 
 Second four bytes are the number of the slice you're sending, starting at "00 00 00 00"
 
-Third four bytes are the length of the file.
+Third four bytes are the length of the slice.
 
 Fourth four bytes are a CRC-32 0xEDB88320 checksum of the slice you're sending, without the padded 00's.
 
