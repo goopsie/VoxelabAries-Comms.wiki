@@ -2,8 +2,8 @@ Welcome to the VoxelabAries-Comms wiki!
 
 Here's some stuff i learned.
 Printer just sends gcode over TCP on port 8899.
-Start communication by sending "~M601 S1\n" after connecting.
-You can send regular gcode at this point, but all messages have to be prefixed with "~"
+Start communication by sending "\~M601 S1\n" after connecting.
+You can send regular gcode at this point, but all messages have to be prefixed with "\~"
 If you want to save files, things get tricky.
 
 ~M28 [filelength] 0:/user/[filename].gcode\n
