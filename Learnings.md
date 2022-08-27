@@ -25,5 +25,3 @@ Fourth four bytes are a CRC-32 0xEDB88320 checksum of the slice you're sending, 
 
 After this, the rest of the slice is normal gcode.
 M29 to save.
-
-The printer uses xgcode 1.0, [this person](https://github.com/slic3r/Slic3r/issues/4869) has a good analysis
